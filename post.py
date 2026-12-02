@@ -2,8 +2,9 @@ import json, os, urllib.request, urllib.parse
 
 TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 CHAT = "@QuizConcorsiOgniGiorno"
-PROMO = ("Ti servono tutte le regole della 241 in poche pagine? "
-         "Schemi, tabelle e 60 quiz con soluzioni:\n"
+PROMO = ("Anteprima gratuita degli schemi sulla Legge 241 (4 pagine + quiz):\n"
+         "https://strumentiitalia.gumroad.com/l/legge-241-anteprima\n\n"
+         "Versione completa con tabelle e 60 quiz con soluzioni:\n"
          "https://strumentiitalia.gumroad.com/l/legge-241-schemi")
 
 def call(method, data):
